@@ -7,13 +7,7 @@
   </head>
   <body>
     <header>
-      <img
-        src="https://avatanplus.com/files/resources/original/57d6c6ae830921571ef819c9.jpg"
-        alt="Фільмотека"
-        width="600"
-        height="400"
-      />
-      <p><strong>Films</strong></p>
+      <a href="index.html" id="logo">Films</a>
       <nav>
         <ul>
           <li><a href="#inside">Що всередині</a></li>
@@ -25,11 +19,23 @@
       </nav>
     </header>
     <main>
+      <section id="hero">
+        <h1>Films - власна фільмотека</h1>
+        <p>Власна фільмотека, де можна зібрати колекцію улюблених фільмів.</p>
+        <img
+          src="https://avatanplus.com/files/resources/original/57d6c6ae830921571ef819c9.jpg"
+          alt="Зображення фотоплівки на білому фоні"
+          width="600"
+          height="400"
+        />
+      </section>
       <section id="inside">
-        <h1>Films</h1>
-        <p>Особиста фільмотека.</p>
-        <h2>Всередині</h2>
-        <h3>Популярні фільми-класика у колекції</h3>
+        <h2>
+          Фільмотека зі збіркою фільмів-класики для кіноманів, які хочуть
+          подивитися щось нове.
+        </h2>
+        <h3>Всередині:</h3>
+        <p>Популярні фільми-класика у колекції</p>
         <ul>
           <li>
             <strong> «Інтерстеллар» (Interstellar, 2014): </strong>
@@ -47,7 +53,7 @@
           <li>
             <strong>«Хрещений батько» (The Godfather, 1972):</strong>
             легендарна кримінальна сага Френсіса Форда Копполи про
-            італо-американськамафіозну родину Корлеоне. Оцінка: 9.7/10.
+            італо-американська мафіозну родину Корлеоне. Оцінка: 9.7/10.
           </li>
           <li>
             <strong>
@@ -70,12 +76,12 @@
             Обери відповідний тарифний план та заповни форму підписки нижче.
           </li>
           <li>Поділися посиланням на свою добірку.</li>
-          <li>Переглядай так насолоджуйся фільмами</li>
+          <li>Переглядай та насолоджуйся фільмами</li>
         </ol>
       </section>
       <section id="pricing">
         <h2>Тарифи</h2>
-        <table style="border-spacing: 15px">
+        <table>
           <caption>
             <h3>Порівняння тарифних планів фільмотеки</h3>
           </caption>
@@ -85,26 +91,29 @@
               <th scope="col">Base</th>
               <th scope="col">Advanced</th>
               <th scope="col">Pro</th>
+              <th scope="col">ProBook</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <th style="text-align: left">Можливості</th>
-              <td style="text-align: center">Базова фільмотека</td>
-              <td style="text-align: center">Розширена фільмотека</td>
-              <td style="text-align: center">Вся фільмотека</td>
+              <th scope="row">Можливості</th>
+              <td>Базова фільмотека</td>
+              <td>Розширена фільмотека</td>
+              <td>Вся фільмотека</td>
+              <td>Вся бібліотека</td>
             </tr>
             <tr>
-              <th style="text-align: left">Функції</th>
-              <td style="text-align: center">Базові функції</td>
-              <td style="text-align: center">Розширені функції</td>
-              <td style="text-align: center">Всі функції</td>
+              <th scope="row">Функції</th>
+              <td>Базові функції</td>
+              <td>Розширені функції</td>
+              <td colspan="2">Всі функції</td>
             </tr>
             <tr>
-              <th style="text-align: left">Ціна</th>
-              <td style="text-align: center">0 грн</td>
-              <td style="text-align: center">99 грн</td>
-              <td style="text-align: center">199 грн</td>
+              <th scope="row">Ціна</th>
+              <td>0 грн</td>
+              <td>99 грн</td>
+              <td>199 грн</td>
+              <td>249 грн</td>
             </tr>
           </tbody>
         </table>
@@ -115,27 +124,50 @@
         <form>
           <p>
             <label for="username">Нікнейм</label>
-            <input type="text" id="username" required />
+            <input name="username" type="text" id="username" required />
           </p>
           <p>
             <label for="email">Пошта</label>
-            <input type="text" id="email" required />
+            <input name="email" type="email" id="email" required />
           </p>
           <p>
             <label for="phone">Телефон</label>
-            <input type="text" id="phone" required />
+            <input name="phone" type="tel" id="phone" />
           </p>
           <p>
-            Оберіть тариф
-            <select>
+            <label for="message">Побажання</label>
+            <textarea
+              name="message"
+              id="message"
+              placeholder="Ваші побажання"
+            ></textarea>
+          </p>
+          <p>
+            <label for="tarif">Оберіть тариф</label>
+            <select name="tarif" id="tarif">
               <option value="1">Base</option>
               <option value="2">Advanced</option>
               <option value="3">Pro</option>
+              <option value="4">ProBook</option>
             </select>
           </p>
           <p>
-            <label for="tarif">Погодитися з умовами користування</label>
-            <input type="checkbox" id="tarif" required />
+            <label for="legal">Погодитися з умовами користування</label>
+            <input name="legal" type="checkbox" id="legal" required />
+          </p>
+          <p>
+            Відправляти сповіщення?
+            <br />
+            <label for="notify-yes">Так</label>
+            <input
+              name="notify"
+              type="radio"
+              id="notify-yes"
+              value="yes"
+              checked
+            />
+            <label for="notify-no">Ні</label>
+            <input name="notify" type="radio" id="notify-no" value="no" />
           </p>
           <p>
             <button type="submit">Підписатися</button>
@@ -143,22 +175,20 @@
         </form>
       </section>
     </main>
-    <footer>
-      <section id="contacts">
-        <h2 style="font-size: medium">2026 Films.</h2>
-        <p>
-          Зв'язатися з нами:
-          <a href="mailto:films@gmail.com">films@gmail.com</a>
-        </p>
-        <ul>
-          <li>
-            <a href="https://instagram.com">Instagram </a>
-          </li>
-          <li>
-            <a href="https://youtube.com">YouTube </a>
-          </li>
-        </ul>
-      </section>
+    <footer id="contacts">
+      <p>2026 Films.</p>
+      <p>
+        Зв'язатися з нами:
+        <a href="mailto:films@gmail.com">films@gmail.com</a>
+      </p>
+      <ul>
+        <li>
+          <a href="https://instagram.com">Instagram </a>
+        </li>
+        <li>
+          <a href="https://youtube.com">YouTube </a>
+        </li>
+      </ul>
     </footer>
   </body>
 </html>
