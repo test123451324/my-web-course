@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Films - фільмотека</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" id="logo">Films</a>
+      <nav>
+        <ul>
+          <li><a href="#inside">Що всередині</a></li>
+          <li><a href="#usage">Як користуватися</a></li>
+          <li><a href="#pricing">Тарифи</a></li>
+          <li><a href="#subscribe">Підписка</a></li>
+          <li><a href="#faq">Часті запитання та відповіді</a></li>
+          <li><a href="#contacts">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <h1>Films - власна фільмотека</h1>
+        <p>Власна фільмотека, де можна зібрати колекцію улюблених фільмів.</p>
+        <img
+          src="https://avatanplus.com/files/resources/original/57d6c6ae830921571ef819c9.jpg"
+          alt="Фотоплівка на білому фоні"
+          width="600"
+          height="400"
+        />
+      </section>
+      <section id="usage">
+        <h2>Як почати користуватися</h2>
+        <ul>
+          <li>
+            Обери відповідний тарифний план та заповни форму підписки нижче.
+          </li>
+          <li>Поділися посиланням на свою добірку.</li>
+          <li>Переглядай та насолоджуйся фільмами</li>
+        </ul>
+      </section>
+      <section id="inside" class="text">
+        <h2>Фільмотека зі збіркою фільмів-класики для кіноманів.</h2>
+        <p><strong>Всередині</strong>:</p>
+        <p>Популярні фільми-класика у колекції</p>
+        <ol>
+          <li>
+            <strong>«Інтерстеллар» (Interstellar, 2014):</strong>
+            культова науково-фантастична драма Крістофера Нолана про космічну
+            експедицію крізь кротовину заради порятунку людства. Оцінка: 9.8/10.
+          </li>
+          <li>
+            <strong
+              >«На Західному фронті без змін» (All Quiet on the Western Front,
+              1930 / 2022):</strong
+            >
+            пронизлива антивоєнна драма за романом Еріха Марії Ремарка про долю
+            молодих солдатів у окопах Першої світової війни. Оцінка: 9.5/10.
+          </li>
+          <li>
+            <strong>«Хрещений батько» (The Godfather, 1972):</strong>
+            легендарна кримінальна сага Френсіса Форда Копполи про
+            італо-американську мафіозну родину Корлеоне. Оцінка: 9.7/10.
+          </li>
+          <li>
+            <strong
+              >«Втеча з Шоушенка» (The Shawshank Redemption, 1994):</strong
+            >
+            класична психологічна драма про силу надії, дружбу та боротьбу за
+            свободу за ґратами. Оцінка: 9.9/10.
+          </li>
+          <li>
+            <strong>«Список Шиндлера» (Schindler's List, 1993):</strong>
+            історична біографічна драма Стівена Спілберга про порятунок тисяч
+            життів під час Другої світової війни. Оцінка: 9.6/10.
+          </li>
+        </ol>
+      </section>
+
+      <section id="pricing" class="water">
+        <h2>Тарифи</h2>
+        <table>
+          <caption>
+            <h3>Порівняння тарифних планів фільмотеки</h3>
+          </caption>
+          <thead>
+            <tr class="thb">
+              <th></th>
+              <th scope="col">Base</th>
+              <th scope="col">Advanced</th>
+              <th scope="col">Pro</th>
+              <th scope="col">ProBook</th>
+            </tr>
+          </thead>
+          <tbody class="table">
+            <tr class="tablet">
+              <th scope="row">Можливості</th>
+              <td>Базова фільмотека</td>
+              <td>Розширена фільмотека</td>
+              <td>Вся фільмотека</td>
+              <td>Вся бібліотека</td>
+            </tr>
+            <tr>
+              <th scope="row">Функції</th>
+              <td>Базові функції</td>
+              <td>Розширені функції</td>
+              <td colspan="2">Всі функції</td>
+            </tr>
+            <tr>
+              <th scope="row">Ціна</th>
+              <td>0 грн</td>
+              <td>99 грн</td>
+              <td>199 грн</td>
+              <td>249 грн</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="subscribe">
+        <h2>Підписка</h2>
+        <form>
+          <p>
+            <label for="username">Нікнейм</label>
+            <input name="username" type="text" id="username" required />
+          </p>
+          <p>
+            <label for="email">Пошта</label>
+            <input name="email" type="email" id="email" required />
+          </p>
+          <p>
+            <label for="phone">Телефон</label>
+            <input name="phone" type="tel" id="phone" />
+          </p>
+          <p>
+            <label for="message">Побажання</label>
+            <textarea
+              name="message"
+              id="message"
+              placeholder="Ваші побажання"
+            ></textarea>
+          </p>
+          <p>
+            <label for="tarif">Оберіть тариф</label>
+            <select name="tarif" id="tarif">
+              <option value="base">Base</option>
+              <option value="advanced">Advanced</option>
+              <option value="pro">Pro</option>
+              <option value="probook">ProBook</option>
+            </select>
+          </p>
+          <p>
+            <label for="legal">Погодитися з умовами користування</label>
+            <input name="legal" type="checkbox" id="legal" required />
+          </p>
+          <p>
+            Формат сповіщень
+            <br />
+            <label for="notify-email">Email</label>
+            <input
+              name="notify"
+              type="radio"
+              id="notify-email"
+              value="email"
+              checked
+            />
+            <label for="notify-tg">Telegram</label>
+            <input name="notify" type="radio" id="notify-tg" value="tg" />
+          </p>
+          <p>
+            <button type="submit">Підписатися</button>
+          </p>
+        </form>
+      </section>
+      <section id="faq">
+        <details>
+          <summary>Чи обов'язковий номер телефону для реєстрації?</summary>
+          <p>Ні, він не обов'язковий.</p>
+        </details>
+        <details>
+          <summary>Чи треба купляти тариф для користування?</summary>
+          <p>Ні, це не обов'язково.</p>
+        </details>
+        <details>
+          <summary>Як часто додаються нові фільми в фільмотеку?</summary>
+          <p>Кожний тиждень.</p>
+        </details>
+      </section>
+    </main>
+    <footer id="contacts">
+      <p>2026 Films&copy;.</p>
+      <p>
+        Зв'язатися з нами:
+        <a href="mailto:films@gmail.com">films@gmail.com</a>
+      </p>
+      <ul>
+        <li>
+          <a href="https://instagram.com">Instagram </a>
+        </li>
+        <li>
+          <a href="https://youtube.com">YouTube </a>
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>
